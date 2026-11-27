@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NetGuard - Network Security</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a href="#" class="logo">NetGuard</a>
+  <!-- aria-label/aria-expanded: screen reader users ke liye -->
+  <button id="menuBtn" class="menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  <nav id="menu">
+    <a href="#features">Features</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Secure your network in minutes</h1>
+  <p>Monitor devices, detect threats and stay protected.</p>
+  <a class="btn" href="#contact">Get started</a>
+</section>
+
+<section id="features" class="grid">
+  <article class="card"><h3>Real-time monitoring</h3><p>See every device on your network live.</p></article>
+  <article class="card"><h3>Threat detection</h3><p>Get alerts when something looks suspicious.</p></article>
+  <article class="card"><h3>Easy reports</h3><p>Download clear weekly security reports.</p></article>
+</section>
+
+<section id="contact">
+  <h2>Contact us</h2>
+  <form id="form" novalidate>
+    <label for="email">Email</label>
+    <input id="email" type="email">
+    <small id="emailErr" class="err" role="alert"></small>
+
+    <label for="msg">Message</label>
+    <textarea id="msg" rows="4"></textarea>
+    <small id="msgErr" class="err" role="alert"></small>
+
+    <button class="btn">Send</button>
+    <p id="ok" class="ok"></p>
+  </form>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
